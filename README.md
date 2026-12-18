@@ -1,5 +1,17 @@
 # PartnerBoost Amazon 数据爬虫工具
 
+## 操作界面
+
+运行下面的命令打开桌面操作界面。
+
+```powershell
+python partnerboost_gui.py
+```
+
+Windows 下也可以双击 `start_gui.bat` 启动。
+
+界面可以填写抓取数量、每页数量、国家站点、PartnerBoost 分类 ID、关键词、品牌、价格和佣金门槛。留空“离线数据”时使用已登录的 Chrome 会话在线抓取，选择 JSONL 文件时可以离线重新筛选。结果分类支持品牌、PartnerBoost 分类字段和销量区间。
+
 这个工具复用已登录的 Chrome 会话，抓取 PartnerBoost Amazon Offers & Links 接口，并按销量、佣金、价格、品牌和关键词筛选商品。结果会导出为 Excel 和 JSONL。商品分类可以使用品牌、接口分类字段或销量区间。
 
 ## 安装
